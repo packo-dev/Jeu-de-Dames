@@ -10,6 +10,7 @@ Projet de programmation B1 - Jeu de dames pour 2 joueurs en Java avec interface 
 |-----|--------|
 | Brossier | Ethan |
 | yakut | elif|
+antoine massouh
 
 ---
 
